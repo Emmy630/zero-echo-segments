@@ -1,0 +1,12 @@
+{
+  "language": "Python 3",
+  "time_limit_seconds": 5,
+  "memory_limit_megabytes": 512,
+  "constraints": {
+    "n": "1 <= n <= 200000",
+    "k": "1 <= k <= 20",
+    "a_i": "0 <= a_i < 2^30"
+  },
+  "input_files": "test_cases/*.in",
+  "output_files": "test_cases/*.out"
+}
